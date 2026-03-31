@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAN ZAMAN | المنيو الملكي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-green: #062c06;
+            --glass: rgba(255, 255, 255, 0.07);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1000&auto=format&fit=crop'); /* خلفية قهوة فخمة */
+            background-attachment: fixed;
+            background-size: cover;
+            font-family: 'Cairo', sans-serif;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--gold);
+            margin-bottom: 30px;
+        }
+
+        .logo-title {
+            font-family: 'Amiri', serif;
+            font-size: 42px;
+            color: var(--gold);
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .sub-logo {
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        .category-block {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .category-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-right: 4px solid var(--gold);
+            padding-right: 15px;
+        }
+
+        .category-header h2 {
+            margin: 0;
+            font-size: 22px;
+            color: var(--gold);
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .item-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .item-name {
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .item-price {
+            font-family: 'monospace';
+            font-size: 18px;
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+
+        /* تأثير الذهب عند اللمس */
+        .menu-item:active {
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="logo-title">كان زمان</h1>
+            <div class="sub-logo">KAN ZAMAN COFFEE</div>
+        </header>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2>ركن المزاج (ساخن)</h2>
+            </div>
+            <div class="menu-item"><span>شاي كشري</span> <span class="item-price">10</span></div>
+            <div class="menu-item"><span>شاي فتلة / نكهات</span> <span class="item-price">15 / 20</span></div>
+            <div class="menu-item"><span>قهوة تركي</span> <span class="item-price">20</span></div>
+            <div class="menu-item"><span>قهوة حليب / بندق</span> <span class="item-price">30</span></div>
+            <div class="menu-item"><span>نسكافيه (حليب / 3*1)</span> <span class="item-price">30 / 20</span></div>
+            <div class="menu-item"><span>كابتشينو / لاتيه</span> <span class="item-price">30</span></div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2>ركن الأعشاب والدفء</h2>
+            </div>
+            <div class="menu-item"><span>يانسون / كركديه / نعناع</span> <span class="item-price">15</span></div>
+            <div class="menu-item"><span>قرفة / جنزبيل / ليمون</span> <span class="item-price">15</span></div>
+            <div class="menu-item"><span>هوت سيدر / كوكتيل أعشاب</span> <span class="item-price">25</span></div>
+            <div class="menu-item"><span>سحلب (مكسرات / فواكه)</span> <span class="item-price">35 / 50</span></div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2>ركن المنعشات الباردة</h2>
+            </div>
+            <div class="menu-item"><span>ليمون (سادة / نعناع / حليب)</span> <span class="item-price">25 / 30</span></div>
+            <div class="menu-item"><span>مانجا / كوكتيل</span> <span class="item-price">40 / 50</span></div>
+            <div class="menu-item"><span>مخيتو / صن شاين</span> <span class="item-price">35</span></div>
+            <div class="menu-item"><span>أوريو آيس كريم</span> <span class="item-price">30</span></div>
+            <div class="menu-item"><span>زبادي فواكه</span> <span class="item-price">35</span></div>
+        </div>
+
+        <div class="category-block">
+            <div class="category-header">
+                <h2>الحاجة الساقعة</h2>
+            </div>
+            <div class="menu-item"><span>بيبسي / ميرندا / استنج</span> <span class="item-price">30</span></div>
+            <div class="menu-item"><span>ريد بول</span> <span class="item-price">100</span></div>
+            <div class="menu-item"><span>مياه معدنية (صغير / كبير)</span> <span class="item-price">10 / 15</span></div>
+        </div>
+
+        <div class="footer">
+            <p>جميع الأسعار بالجنيه المصري<br>نورتونا في كان زمان</p>
+        </div>
+    </div>
+
+</body>
+</html>
